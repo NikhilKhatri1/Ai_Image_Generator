@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Auto-generated mock-up of the Task Management UI based on provided JSON. -->
+<svg width="1440" height="900" viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" font-family="Roboto, Arial, sans-serif">
+  <style>
+    .header { fill: #5A5A7A; }
+    .sidebar { fill: #F5F5F7; }
+    .sidebar-item { fill: #F5F5F7; }
+    .sidebar-item.active { fill: #E8E4F3; }
+    .sidebar-item.nested { fill: #F0EDF7; }
+    .text-primary { fill: #1976D2; }
+    .text-secondary { fill: #757575; }
+    .text { fill: #333333; }
+    .brand-sub { fill: #FFA726; font-size: 12px; }
+    .brand-title { fill: #FFFFFF; font-size: 20px; font-weight: 700; }
+    .tab { font-size: 14px; }
+    .tab.active { fill: #1976D2; font-weight: 600; }
+    .tab.inactive { fill: #757575; }
+    .table-header { fill: #666666; font-weight: 600; font-size: 14px; }
+    .empty-msg { fill: #757575; font-size: 14px; }
+  </style>
+
+  <!-- Header -->
+  <rect class="header" x="0" y="0" width="1440" height="64" />
+  <!-- Brand -->
+  <text class="brand-title" x="20" y="26">Olive</text>
+  <text class="brand-sub" x="20" y="46">Transaction Intelligence</text>
+  <!-- User Avatar -->
+  <circle cx="1390" cy="32" r="20" fill="#FFA726" />
+
+  <!-- Sidebar -->
+  <rect class="sidebar" x="0" y="64" width="260" height="836" />
+
+  <!-- Sidebar Items -->
+  <!-- Dashboard -->
+  <rect class="sidebar-item" x="0" y="64" width="260" height="56" />
+  <text class="text-secondary" x="20" y="98">Dashboard</text>
+  <!-- My Tasks (Active) -->
+  <rect class="sidebar-item active" x="0" y="120" width="260" height="56" />
+  <text class="text-primary" x="20" y="154">My Tasks</text>
+  <!-- Assigned Task List (Nested) -->
+  <rect class="sidebar-item nested" x="0" y="176" width="260" height="56" />
+  <text class="text-secondary" x="20" y="210">Assigned Task List</text>
+  <!-- Assigned Require... -->
+  <rect class="sidebar-item" x="0" y="232" width="260" height="56" />
+  <text class="text-secondary" x="20" y="266">Assigned Require...</text>
+  <!-- Leave Management -->
+  <rect class="sidebar-item" x="0" y="288" width="260" height="56" />
+  <text class="text-secondary" x="20" y="322">Leave Management</text>
+
+  <!-- Main Content Background -->
+  <rect x="260" y="64" width="1180" height="836" fill="#FFFFFF" />
+
+  <!-- Main Title -->
+  <text class="text" x="300" y="114" font-size="24" font-weight="500">Welcome to Your Task</text>
+
+  <!-- Tabs -->
+  <text class="tab active" x="300" y="154">OPEN</text>
+  <line x1="300" y1="158" x2="346" y2="158" stroke="#1976D2" stroke-width="2" />
+  <text class="tab inactive" x="380" y="154">IN PROGRESS</text>
+  <text class="tab inactive" x="510" y="154">PENDING</text>
+  <text class="tab inactive" x="600" y="154">COMPLETED</text>
+
+  <!-- Table Header Row Background -->
+  <rect x="260" y="174" width="1180" height="40" fill="#F5F5F5" />
+
+  <!-- Table Headers -->
+  <text class="table-header" x="270" y="198">Task Id</text>
+  <text class="table-header" x="445" y="198">Status</text>
+  <text class="table-header" x="620" y="198">Task Description</text>
+  <text class="table-header" x="1130" y="198">Assigned By</text>
+  <text class="table-header" x="1350" y="198">Deadline Date</text>
+
+  <!-- Empty State Message -->
+  <text class="empty-msg" x="660" y="300">No tasks found for OPEN status.</text>
+</svg>
